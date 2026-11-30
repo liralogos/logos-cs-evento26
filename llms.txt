@@ -3,7 +3,7 @@
 > Evento presencial de vagas limitadas: quarta-feira, 9 de dezembro de 2026, das 8h30 às 11h, na R. Gomes de Carvalho, 1069, Vila Olímpia, São Paulo. Apenas 16 lugares. Gerando ROI pelo cuidado e cumprindo o que a nova NR-1 pede.
 
 ## Página
-- [Página do evento](https://erik-akaishi.github.io/logos-cs-evento26/): programa, calculadora de ROI em saúde mental, quem fala, perguntas frequentes e inscrição.
+- [Página do evento](https://liralogos.github.io/logos-cs-evento26/): programa, calculadora de ROI em saúde mental, quem fala, perguntas frequentes e inscrição.
 
 ## Quem organiza
 - [Logos CS](https://logoscs.com.br): consultoria de CS, CX e Vendas, com Leandro Lira.

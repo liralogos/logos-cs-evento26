@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://erik-akaishi.github.io/logos-cs-evento26/sitemap.xml
+Sitemap: https://liralogos.github.io/logos-cs-evento26/sitemap.xml
