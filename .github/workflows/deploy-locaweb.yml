@@ -12,5 +12,5 @@ jobs:
           username: ${{ secrets.LOCAWEB_FTP_USER }}
           password: ${{ secrets.LOCAWEB_FTP_PASSWORD }}
           local-dir: landingpage/
-          server-dir: /
+          server-dir: public_html/landingpage/
           dangerous-clean-slate: false
