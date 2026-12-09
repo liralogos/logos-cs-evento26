@@ -31,7 +31,7 @@ $empresa     = campo('Empresa');
 $cargo       = campo('Cargo');
 $colaboradores = campo('Colaboradores');
 $whatsapp    = campo('WhatsApp');
-$adequada    = campo('Adequada NR-1');
+$adequada    = campo('Adequada_NR-1'); // PHP troca espaço por sublinhado no nome do campo
 $consent     = campo('Consentimento');
 
 if ($nome === '' || $empresa === '' || $cargo === '' || $colaboradores === '' || $whatsapp === '' || $adequada === '') {
